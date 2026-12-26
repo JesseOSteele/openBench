@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>openBench: free, open-source tools</title>
+<meta name="description" content="discPrint, jobBench and wayPrint: free, open-source tools from one workshop.">
+<link rel="icon" href="img/openbench.svg">
+<link rel="apple-touch-icon" href="img/openbench.png">
+<style>
+:root{--bg:#f5f5f7;--card:#fff;--fg:#1d1d1f;--muted:#6e6e73;--line:#e3e3e8;--accent:#0a6cff}
+@media(prefers-color-scheme:dark){:root{--bg:#151518;--card:#212126;--fg:#f2f2f4;--muted:#a0a0a8;--line:#33333b;--accent:#4c94ff;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Inter","Noto Sans",system-ui,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 48px}
+header{background:radial-gradient(circle at 15% 0,#1f5fd8 0,#163c86 22%,#0b1a3a 50%,#0a1732 100%);color:#fff;border-radius:20px;padding:36px 28px;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+header img{width:112px;height:112px}
+h1{font-size:clamp(34px,8vw,56px);margin:0;letter-spacing:-.03em;line-height:1.1}
+i{font-style:normal;color:var(--accent)}header i{color:#7db8ff}
+header p{margin:6px 0 0;color:#c9d9f7;font-size:18px}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;margin-top:18px}
+article{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.shot{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
+.body{padding:16px;display:flex;flex-direction:column;flex:1}
+.name{display:flex;gap:12px;align-items:center}h2{margin:0;font-size:24px}
+.on{color:var(--muted);font-size:13px;margin-top:0}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin:auto 0 0}
+.links a{text-decoration:none;color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:8px 14px}
+.links a.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+footer{color:var(--muted);font-size:13px;margin-top:24px}footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<header><img src="img/openbench.svg" alt=""><div><h1>open<i>Bench</i></h1><p>Free, open-source tools from one workshop. No accounts, and your work stays with you.</p></div></header>
+<div class="apps">
+<article><img class="shot" src="img/discprint-shot.png" alt="discPrint designing a CD label" loading="lazy"><div class="body"><div class="name"><img src="img/discprint.png" alt="" width="56" height="56"><h2>disc<i>Print</i></h2></div><p>Make your own CD labels and jewel case inserts, then print them at true size.</p><p class="on">Windows · Intel Mac · Linux</p>
+<p class="links"><a class="primary" href="https://github.com/JesseOSteele/discPrint/releases">Download</a><a href="https://github.com/JesseOSteele/discPrint">About and source</a></p></div></article>
+<article><img class="shot" src="img/jobbench-shot.png" alt="jobBench showing its jobs dashboard" loading="lazy"><div class="body"><div class="name"><img src="img/jobbench.png" alt="" width="56" height="56"><h2>job<i>Bench</i></h2></div><p>A private tracker for repair and making jobs: clients, parts, time and pay. Keeps your data on your own computer or server.</p><p class="on">Windows · Intel Mac · Linux server · iPhone (with a server)</p>
+<p class="links"><a class="primary" href="https://github.com/JesseOSteele/jobBench/releases/latest">Download</a><a href="https://github.com/JesseOSteele/jobBench">About and source</a></p></div></article>
+<article><img class="shot" src="img/wayprint-shot.png" alt="wayPrint editing a cycle route sign" loading="lazy"><div class="body"><div class="name"><img src="img/wayprint.png" alt="" width="56" height="56"><h2>way<i>Print</i></h2></div><p>Design and print guerrilla wayfinding signs and labels, from cycle routes to station-style signs.</p><p class="on">Windows · Intel Mac · Linux</p>
+<p class="links"><a class="primary" href="https://github.com/JesseOSteele/wayPrint/releases">Download</a><a href="https://github.com/JesseOSteele/wayPrint">About and source</a></p></div></article>
+</div>
+<footer><p>Made by Jesse Steele. All three apps are free software under the <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0-or-later</a>. The desktop apps aren't signed, so read the first-launch steps on each app's page. Found a problem? Open an issue on that app's GitHub page.</p></footer>
+</main>
+</body>
+</html>
